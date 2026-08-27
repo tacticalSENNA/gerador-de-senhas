@@ -1,0 +1,143 @@
+body {
+    background-color: #ade7fd;
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+}
+#password {
+    width: 310px;
+    height: 45px;
+    font-size: 19px;
+    padding: 11px;
+    border: 2px solid #f11000;
+    border-radius: 8px;
+    box-sizing: border-box;
+    margin-top: 20px;
+    text-align: center;
+
+}
+input[type="range"] {
+    width: 300px;
+    height: 6px;
+    margin: 10px auto 20px;
+}
+
+button {
+    padding: 12px 20px;
+    font-size: 15px;
+    cursor: pointer;
+    border-radius: 8px;
+    border: none;
+    margin: 5px;
+    transition: transform 0.2s ease;
+}
+
+button:hover {
+
+    transform: scale(1.05);
+}
+
+button:active {
+
+    transform: scale(0.95);
+}
+/*BARRA DE FORÇA */
+
+#strengthBar {
+    width: 300px;
+    height: 10px;
+    background-color: whitesmoke;
+    border-radius: 10px;
+    margin: 10px auto;
+}
+
+#strengthProgress {
+    height: 100%;
+    width: 0%;
+    background-color: green;
+    border-radius: 10px;
+    transition: width 0.3s ease;
+}
+
+/*Cartão*/
+.container {
+    width: 400px;
+    margin: 50px auto;
+    padding: 30px;
+    background-color: bisque;
+    border-radius: 15px;
+    box-sizing: border-box;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+}
+
+h1 {
+
+    font-size: 30px;
+    margin-bottom: 25px;
+    
+}
+
+h1 span {
+
+    background-image: url("Tijolos.png");
+    -webkit-background-clip: text;
+    background-clip: text;
+    background-size: cover;
+    color: transparent;
+    text-shadow: 0 0 8px rgba(255, 80, 0, 0.6);
+    animation: fogo 1.5s infinite alternate;
+}
+
+#generateButton {
+
+    background-color: #f11000;
+    color: white;
+}
+
+#copyButton {
+
+    background-color: #333;
+    color: white;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 500px) {
+    .container {
+        width: 90%;
+        padding: 20px;
+        margin: 30px auto;
+}
+
+#password {
+    width: 100%;
+}
+
+input[type="range"] {
+    width: 100%;    
+}
+
+#strengthBar {
+    width: 100%;
+}
+
+h1 {
+    font-size: 24px;
+}
+
+
+button {
+    width: 100%;
+    margin: 5px 0;
+}
+}
+/*Efeito de Fogo*/
+@keyframes Fogo {
+    from {
+        text-shadow: 0 0 5px rgba(255, 80, 0, 0.4);
+    }
+
+    to {
+        text-shadow: 0 0 15px rgba(255, 80, 0, 0.9);
+    }
+
+}

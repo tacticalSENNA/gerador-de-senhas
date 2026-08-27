@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Gerador de Senhas</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <div class="container">
+    <h1>🔐 <span>Gerador de Senhas</span></h1>
+
+    <label for="complexity">
+        Complexidade: 
+        <span id="complexityValue">Média</span>
+    </label> 
+    <input type="range" id="complexity" min="1" max="5" value="3">
+
+    <label for="length">
+        Quantidade de Caracteres:
+        <span id="lengthValue">12</span> 
+    </label>
+    <input type="range" id="length" min="6" max="30" value="12">
+
+    <input id="password" readonly>
+
+    <p>
+        Força: 
+    <span id="strengthValue">-</span>
+    </p>
+
+    <div id="strengthBar">
+        <div id="strengthProgress"></div>
+    </div>
+    
+    <br><br>
+    <button id="generateButton">Gerar Senha</button>
+    <button id="copyButton">Copiar</button>
+    <script src="script.js"></script>
+</body>
+</html>
